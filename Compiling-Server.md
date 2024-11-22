@@ -1,3 +1,7 @@
+## Full build: dev_wolf_branch
+
+- cd /usr/src/dev_wolf_branch/ && gmake all -j20
+
 ## Full build: mainline
 
 - cd /usr/src/mainline/Server/ && gmake all -j20
