@@ -1,3 +1,7 @@
-**Full build: mainline_released**
+## Full build: mainline
+
+- cd /usr/src/mainline/Server/ && gmake all -j20
+
+## Full build: mainline_released
 
 - cd /usr/src/mainline_released/Server/ && gmake all -j20
