@@ -4,7 +4,7 @@
 
 ## Full build: mainline
 
-- cd /usr/src/mainline/Server/ && gmake all -j20
+- cd /usr/src/mainline/ && gmake all -j20
 
 ## Full build: mainline_cython
 
@@ -12,4 +12,4 @@
 
 ## Full build: mainline_released
 
-- cd /usr/src/mainline_released/Server/ && gmake all -j20
+- cd /usr/src/mainline_released/ && gmake all -j20
