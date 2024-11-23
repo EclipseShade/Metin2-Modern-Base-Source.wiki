@@ -87,6 +87,9 @@ cd /usr/ports/graphics/devil && make install clean
 - CRYPTOPP: [STATIC][THREADS][BUILD WITH MODERN GCC]
 cd /usr/ports/security/cryptopp && make install clean
 
+###  OPENSSL
+cd /usr/ports/security/openssl && make install clean
+
 - MariaDB
 cd /usr/ports/databases/mariadb-client && make install clean
 cd /usr/ports/databases/mariadb-server && make install clean
