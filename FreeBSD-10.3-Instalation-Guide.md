@@ -65,3 +65,28 @@ PermitRootLogin yes
 29. service sshd restart
 30. remove freebsd.iso (because it will start again from instalation! )
 31. run
+
+# Instaling packages
+
+- GCC48:
+cd /usr/ports/lang/gcc48 && make install clean
+unselect [JAVA]
+
+- GMAKE:
+cd /usr/ports/devel/gmake && make install clean ALLOW_UNSUPPORTED_SYSTEM=yes
+
+- MAKEDEPEND:
+cd /usr/ports/devel/makedepend && make install clean
+
+- BOOST ALL: [JAM] [FREE PORTABLE]
+cd /usr/ports/devel/boost-all && make install clean
+
+- DEVIL: [UNSELECT ALL][UNSELECT EXAMPLES BUILD/DOCS]
+cd /usr/ports/graphics/devil && make install clean
+
+- CRYPTOPP: [STATIC][THREADS][BUILD WITH MODERN GCC]
+cd /usr/ports/security/cryptopp && make install clean
+
+- MariaDB
+cd /usr/ports/databases/mariadb-client && make install clean
+cd /usr/ports/databases/mariadb-server && make install clean
