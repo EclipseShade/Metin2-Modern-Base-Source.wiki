@@ -68,31 +68,31 @@ PermitRootLogin yes
 
 # Instaling packages
 
-- GCC48:
-cd /usr/ports/lang/gcc48 && make install clean
-unselect [JAVA]
+### GCC48:
+- cd /usr/ports/lang/gcc48 && make install clean
+- unselect [JAVA]
 
-- GMAKE:
-cd /usr/ports/devel/gmake && make install clean ALLOW_UNSUPPORTED_SYSTEM=yes
+### GMAKE:
+- cd /usr/ports/devel/gmake && make install clean ALLOW_UNSUPPORTED_SYSTEM=yes
 
-- MAKEDEPEND:
-cd /usr/ports/devel/makedepend && make install clean
+### MAKEDEPEND:
+- cd /usr/ports/devel/makedepend && make install clean
 
-- BOOST ALL: [JAM] [FREE PORTABLE]
-cd /usr/ports/devel/boost-all && make install clean
+### BOOST ALL: [JAM] [FREE PORTABLE]
+- cd /usr/ports/devel/boost-all && make install clean
 
-- DEVIL: [UNSELECT ALL][UNSELECT EXAMPLES BUILD/DOCS]
-cd /usr/ports/graphics/devil && make install clean
+### DEVIL: [UNSELECT ALL][UNSELECT EXAMPLES BUILD/DOCS]
+- cd /usr/ports/graphics/devil && make install clean
 
 ### CRYPTOPP: [STATIC][THREADS][BUILD WITH MODERN GCC]
-cd /usr/ports/security/cryptopp && make install clean
+- cd /usr/ports/security/cryptopp && make install clean
 
 ###  OPENSSL:
-cd /usr/ports/security/openssl && make install clean
+- cd /usr/ports/security/openssl && make install clean
 
 ### MariaDB:
-cd /usr/ports/databases/mariadb-client && make install clean
-cd /usr/ports/databases/mariadb-server && make install clean
+- cd /usr/ports/databases/mariadb-client && make install clean
+- cd /usr/ports/databases/mariadb-server && make install clean
 
 # MariaDB | MySQL - Secure Instalation
 1. sysrc mysql_enable=YES; service mysql-server start
