@@ -100,3 +100,7 @@ cd /usr/ports/databases/mariadb-server && make install clean
 * Y	(normally root should only be allowed to connect from lcoalhost)
 * Y	(remove test database)
 * Y	(reload privileges)
+
+# Create User For MariaDB / MySQL
+1. mysql -uroot -p
+2. CREATE USER 'metin2'@'%' IDENTIFIED BY "yourpassword"; GRANT ALL PRIVILEGES ON *.* TO 'metin2'@'%' WITH GRANT OPTION; flush privileges; quit;
