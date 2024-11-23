@@ -90,3 +90,13 @@ cd /usr/ports/security/cryptopp && make install clean
 - MariaDB
 cd /usr/ports/databases/mariadb-client && make install clean
 cd /usr/ports/databases/mariadb-server && make install clean
+
+# MariaDB | MySQL - Secure Instalation
+1. sysrc mysql_enable=YES; service mysql-server start
+1.1 mysql_secure_installation
+* enter
+* Y	(set password radom generated) : yourpassword
+* Y	(remove anonymous users)
+* Y	(normally root should only be allowed to connect from lcoalhost)
+* Y	(remove test database)
+* Y	(reload privileges)
