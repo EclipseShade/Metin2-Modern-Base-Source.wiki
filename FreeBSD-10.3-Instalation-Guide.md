@@ -84,9 +84,6 @@ PermitRootLogin yes
 ### DEVIL: [UNSELECT ALL][UNSELECT EXAMPLES BUILD/DOCS]
 - cd /usr/ports/graphics/devil && make install clean
 
-### CRYPTOPP: [STATIC][THREADS][BUILD WITH MODERN GCC]
-- cd /usr/ports/security/cryptopp && make install clean
-
 ###  OPENSSL:
 - cd /usr/ports/security/openssl && make install clean
 
