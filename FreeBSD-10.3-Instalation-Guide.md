@@ -89,10 +89,10 @@ PermitRootLogin yes
 
 ### MariaDB:
 ```bash
-- cd /usr/ports/databases/mariadb-client && make install clean
+cd /usr/ports/databases/mariadb-client && make install clean
 ```
 ```bash
-- cd /usr/ports/databases/mariadb-server && make install clean
+cd /usr/ports/databases/mariadb-server && make install clean
 ```
 
 # MariaDB | MySQL - Secure Instalation
