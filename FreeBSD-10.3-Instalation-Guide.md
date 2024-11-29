@@ -73,19 +73,34 @@ PermitRootLogin yes
 - unselect [JAVA]
 
 ### GMAKE:
-- cd /usr/ports/devel/gmake && make install clean ALLOW_UNSUPPORTED_SYSTEM=yes
+```bash
+cd /usr/ports/devel/gmake && make install clean ALLOW_UNSUPPORTED_SYSTEM=yes
+```
+#
 
 ### MAKEDEPEND:
-- cd /usr/ports/devel/makedepend && make install clean
+```bash
+cd /usr/ports/devel/makedepend && make install clean
+```
+#
 
 ### BOOST ALL: [JAM] [FREE PORTABLE]
-- cd /usr/ports/devel/boost-all && make install clean
+```bash
+cd /usr/ports/devel/boost-all && make install clean
+```
+#
 
 ### DEVIL: [UNSELECT ALL][UNSELECT EXAMPLES BUILD/DOCS]
-- cd /usr/ports/graphics/devil && make install clean
+```bash
+cd /usr/ports/graphics/devil && make install clean
+```
+#
 
 ###  OPENSSL:
-- cd /usr/ports/security/openssl && make install clean
+```bash
+cd /usr/ports/security/openssl && make install clean
+```
+#
 
 ### MariaDB:
 ```bash
@@ -94,6 +109,7 @@ cd /usr/ports/databases/mariadb-client && make install clean
 ```bash
 cd /usr/ports/databases/mariadb-server && make install clean
 ```
+#
 
 # MariaDB | MySQL - Secure Instalation
 1. sysrc mysql_enable=YES; service mysql-server start
