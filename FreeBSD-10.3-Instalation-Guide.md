@@ -88,8 +88,12 @@ PermitRootLogin yes
 - cd /usr/ports/security/openssl && make install clean
 
 ### MariaDB:
+```bash
 - cd /usr/ports/databases/mariadb-client && make install clean
+```
+```bash
 - cd /usr/ports/databases/mariadb-server && make install clean
+```
 
 # MariaDB | MySQL - Secure Instalation
 1. sysrc mysql_enable=YES; service mysql-server start
