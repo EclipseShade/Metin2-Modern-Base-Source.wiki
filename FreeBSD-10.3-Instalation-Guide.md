@@ -68,8 +68,10 @@ PermitRootLogin yes
 
 # Instaling packages
 
-### GCC48:
-- cd /usr/ports/lang/gcc48 && make install clean
+### GCC48: ONLY ON FREEBSD 9.3
+```bash
+cd /usr/ports/lang/gcc48 && make install clean
+```
 - unselect [JAVA]
 
 ### GMAKE:
