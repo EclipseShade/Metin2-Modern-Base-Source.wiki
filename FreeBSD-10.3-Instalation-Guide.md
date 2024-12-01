@@ -80,7 +80,7 @@ cd /usr/ports/devel/gmake && make install clean ALLOW_UNSUPPORTED_SYSTEM=yes
 ```
 #
 
-### MAKEDEPEND:
+### MAKEDEPEND: unselect [DOCS]
 ```bash
 cd /usr/ports/devel/makedepend && make install clean
 ```
