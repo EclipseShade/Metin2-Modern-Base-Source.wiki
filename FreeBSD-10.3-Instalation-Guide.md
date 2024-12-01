@@ -1,22 +1,22 @@
-# Download
-
+## Download
 - VirtualBox: https://www.virtualbox.org/wiki/Downloads
 - FreeBSD 10.3: http://ftp-archive.freebsd.org/pub/FreeBSD-Archive/old-releases/ISO-IMAGES/10.3/FreeBSD-10.3-RELEASE-i386-dvd1.iso
+#
 
-# Create New Machine
+## Create New Machine
+- Name & Operation System: Compile Metin2 - FreeBSD 10.3
+- Type: BSD
+- Version: FreeBSD 32 bit
 
-1.0 Name & Operation System: Compile Metin2 - FreeBSD 10.3
-1.1 Type: BSD
-1.2 Version: FreeBSD 32 bit
+- Hardware:
+- Ram: 50%
+- Processors: 50%
 
-2.0 Hardware:
-2.1 Ram: 50%
-2.2 Processors: 50%
+- Hard Disk: 30 GB
+- Hard Disk Type: VDI
+#
 
-3.0 HardDisk: 30 GB
-3.1 Hard Disk Type: VDI
-
-# Configure Networking
+## Configure Networking
 1. Network -> Bridge Network Adapter: Realtek PCIe GbE Family Controller (yours)
 
 ## FreeBSD 10.3 Instalation
